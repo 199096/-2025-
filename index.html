@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>质量安全2025年度价值观之星荣誉表彰</title>
+  <style>
+    *, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+
+    :root {
+      --deep:    #0D1A12;
+      --dark:    #002D28;
+      --li:      #023B33;
+      --green:   #007563;
+      --mid:     #68A89D;
+      --light:   #C4E0DC;
+      --gold1:   #CEA472;
+      --gold2:   #D89B5F;
+      --gold3:   #E3B88F;
+      --gold4:   #D3A575;
+      --white:   #FFFFFF;
+      --off:     #F6F4F0;
+      --gray:    #676969;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "PingFang SC","Microsoft YaHei","Noto Sans SC",sans-serif;
+      background: var(--off);
+      color: #1a1a1a;
+    }
+
+    /* ══════════════════════ HEADER ══════════════════════ */
+    .hero {
+      background: var(--deep);
+      min-height: 380px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+      padding: 60px 24px 56px;
+    }
+    /* Warm circle glow — like the poster */
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -55%);
+      width: 560px; height: 560px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(180,120,50,0.22) 0%, rgba(180,120,50,0.08) 40%, transparent 70%);
+      pointer-events: none;
+    }
+    /* Outer decorative ring */
+    .hero::after {
+      content: '';
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -55%);
+      width: 500px; height: 500px;
+      border-radius: 50%;
+      border: 1px solid rgba(206,164,114,0.25);
+      pointer-events: none;
+    }
+    /* Second ring */
+    .ring2 {
+      position: absolute;
+      top: 50%; left: 50%;
+      transform: translate(-50%, -55%);
+      width: 620px; height: 620px;
+      border-radius: 50%;
+      border: 1px solid rgba(206,164,114,0.12);
+      pointer-events: none;
+    }
+
+    /* Star sparkles */
+    .star { position: absolute; color: var(--gold1); font-size: 20px; opacity: 0.75; }
+    .s1 { top: 14%; left: 8%; font-size: 26px; }
+    .s2 { top: 10%; right: 10%; font-size: 16px; }
+    .s3 { top: 30%; left: 4%; font-size: 14px; }
+    .s4 { top: 22%; right: 6%; font-size: 22px; }
+    .s5 { bottom: 22%; left: 12%; font-size: 14px; }
+    .s6 { bottom: 18%; right: 8%; font-size: 18px; }
+
+    .hero-logo {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 6px;
+      color: rgba(255,255,255,0.5);
+      margin-bottom: 24px;
+      position: relative;
+      z-index: 1;
+    }
+    .hero-logo span { color: var(--gold1); }
+
+    .hero-year {
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: var(--gold3);
+      margin-bottom: 10px;
+      position: relative; z-index: 1;
+    }
+
+    .hero-title {
+      font-size: 46px;
+      font-weight: 800;
+      color: var(--white);
+      letter-spacing: 3px;
+      line-height: 1.2;
+      text-align: center;
+      position: relative; z-index: 1;
+      background: linear-gradient(135deg, #FFFFFF 0%, var(--gold3) 50%, var(--gold1) 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+
+    .hero-sub {
+      margin-top: 18px;
+      font-size: 15px;
+      color: rgba(255,255,255,0.55);
+      letter-spacing: 1px;
+      position: relative; z-index: 1;
+      text-align: center;
+    }
+
+    .hero-divider {
+      margin-top: 28px;
+      width: 180px;
+      height: 2px;
+      background: linear-gradient(90deg, transparent, var(--gold1), var(--gold2), transparent);
+      position: relative; z-index: 1;
+    }
+
+    /* ══════════════════════ SECTION ══════════════════════ */
+    .section {
+      max-width: 1120px;
+      margin: 0 auto;
+      padding: 56px 24px 40px;
+    }
+
+    .section-hd {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 36px;
+    }
+    .section-hd .icon {
+      width: 44px; height: 44px;
+      background: linear-gradient(135deg, var(--gold1), var(--gold2));
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 22px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 12px rgba(206,164,114,0.35);
+    }
+    .section-hd .title-block { flex: 1; }
+    .section-hd h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--dark);
+      letter-spacing: 1px;
+    }
+    .section-hd p {
+      font-size: 12px;
+      color: var(--gray);
+      margin-top: 2px;
+      letter-spacing: 1px;
+    }
+    .section-hd .count-badge {
+      background: var(--dark);
+      color: var(--gold3);
+      font-size: 13px;
+      font-weight: 600;
+      padding: 5px 16px;
+      border-radius: 20px;
+      letter-spacing: 1px;
+    }
+
+    /* ══════════════════════ INDIVIDUAL CARDS ══════════════════════ */
+    .person-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+    }
+    @media (max-width: 900px) { .person-grid { grid-template-columns: repeat(3, 1fr); } }
+    @media (max-width: 600px) { .person-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .person-card {
+      background: var(--white);
+      border-radius: 16px;
+      padding: 28px 20px 20px;
+      text-align: center;
+      border: 1px solid #E8EDE9;
+      transition: transform 0.25s, box-shadow 0.25s;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .person-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--dark), var(--green), var(--gold1));
+    }
+    .person-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 12px 36px rgba(0,45,40,0.13);
+    }
+
+    .avatar-wrap {
+      width: 100px; height: 100px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--light);
+      background: var(--light);
+      margin-bottom: 14px;
+      flex-shrink: 0;
+      box-shadow: 0 4px 14px rgba(0,45,40,0.12);
+    }
+    .avatar-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      object-position: center top;
+    }
+
+    .person-name {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--dark);
+      letter-spacing: 2px;
+      margin-bottom: 8px;
+    }
+
+    .dept-tag {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 500;
+      padding: 3px 10px;
+      border-radius: 4px;
+      margin-bottom: 10px;
+    }
+    .tag-bj  { background:#EAF0EE; color:#023B33; }
+    .tag-cz  { background:#EBF5F3; color:#037765; }
+    .tag-pqe { background:#FBF4EC; color:#B07830; }
+    .tag-tz  { background:#E6F2F0; color:#007563; }
+
+    .person-motto {
+      font-size: 12px;
+      color: var(--gray);
+      line-height: 1.6;
+      flex: 1;
+      margin-bottom: 16px;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .btn-video {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 18px;
+      background: var(--dark);
+      color: var(--white);
+      border-radius: 6px;
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      letter-spacing: 0.5px;
+      transition: background 0.2s, box-shadow 0.2s;
+      white-space: nowrap;
+    }
+    .btn-video:hover {
+      background: var(--green);
+      box-shadow: 0 4px 14px rgba(0,117,99,0.3);
+    }
+    .btn-video svg { flex-shrink: 0; }
+
+    /* ══════════════════════ TEAM CARDS ══════════════════════ */
+    .team-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+    @media (max-width: 900px) { .team-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (max-width: 560px) { .team-grid { grid-template-columns: 1fr; } }
+
+    .team-card {
+      background: var(--white);
+      border-radius: 16px;
+      overflow: hidden;
+      border: 1px solid #E8EDE9;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .team-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 36px rgba(0,45,40,0.13);
+    }
+
+    .team-photo {
+      width: 100%;
+      aspect-ratio: 16/9;
+      object-fit: cover;
+      object-position: center;
+      display: block;
+      background: var(--light);
+    }
+
+    .team-body {
+      padding: 18px 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .team-dept {
+      font-size: 11px;
+      color: var(--green);
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    .team-name {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--dark);
+      line-height: 1.4;
+    }
+
+    .team-bar {
+      height: 2px;
+      background: linear-gradient(90deg, var(--gold1), transparent);
+      border-radius: 2px;
+    }
+
+    .team-motto {
+      font-size: 12px;
+      color: var(--gray);
+      line-height: 1.65;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .team-btn-row {
+      display: flex;
+      justify-content: flex-end;
+      padding-top: 4px;
+    }
+
+    /* ══════════════════════ DIVIDER BAND ══════════════════════ */
+    .divider-band {
+      background: linear-gradient(135deg, var(--dark) 0%, var(--li) 50%, var(--dark) 100%);
+      padding: 36px 24px;
+      text-align: center;
+    }
+    .divider-band p {
+      font-size: 14px;
+      color: var(--light);
+      letter-spacing: 2px;
+      opacity: 0.85;
+    }
+    .divider-band strong { color: var(--gold3); }
+
+    /* ══════════════════════ FOOTER ══════════════════════ */
+    footer {
+      background: var(--deep);
+      text-align: center;
+      padding: 24px;
+      font-size: 12px;
+      color: rgba(255,255,255,0.3);
+      letter-spacing: 2px;
+    }
+    footer strong { color: var(--gold1); }
+  </style>
+</head>
+<body>
+
+<!-- ══ HERO ══ -->
+<div class="hero">
+  <div class="ring2"></div>
+  <span class="star s1">✦</span>
+  <span class="star s2">✦</span>
+  <span class="star s3">✦</span>
+  <span class="star s4">✦</span>
+  <span class="star s5">✦</span>
+  <span class="star s6">✦</span>
+
+  <div class="hero-logo">理想汽车 <span>·</span> 质量安全</div>
+  <div class="hero-year">2 0 2 5 年 度</div>
+  <h1 class="hero-title">价值观之星荣誉表彰</h1>
+  <div class="hero-divider"></div>
+</div>
+
+<!-- ══ INDIVIDUAL SECTION ══ -->
+<div class="section">
+  <div class="section-hd">
+    <div class="icon">🌟</div>
+    <div class="title-block">
+      <h2>个人价值观之星</h2>
+      <p>Individual Star · 质量安全部</p>
+    </div>
+    <span class="count-badge">共 7 位</span>
+  </div>
+
+  <div class="person-grid">
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/xuzhanmin.jpg" alt="徐占民">
+      </div>
+      <div class="person-name">徐占民</div>
+      <span class="dept-tag tag-pqe">PQE</span>
+      <p class="person-motto">携手攻坚，聚力突破——SPD自研后电驱质量攻坚</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/5WwSC0anZZGgaqdfeAibPn-1775216640125-video-1080p.mp4?md5hash=68fffc683990f5e295c6f83598950a0c&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/zhoujiuhao.jpg" alt="周驹浩">
+      </div>
+      <div class="person-name">周驹浩</div>
+      <span class="dept-tag tag-pqe">PQE</span>
+      <p class="person-motto">匠心守护，展车质量的承诺之旅</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/5cQl4eES0vZfXfVQYyTWji-1775782862420-video-1080p.mp4?md5hash=b32cdcf2f17f612e9e45f9eb869f8a6f&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/liuxianfeng.jpg" alt="刘先锋">
+      </div>
+      <div class="person-name">刘先锋</div>
+      <span class="dept-tag tag-cz">制造质量_常州基地</span>
+      <p class="person-motto">用户视角守护整车静谧一致性</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/6Q8AkewsEylCfM7VmXrfrT-1776940675707-video-1080p.mp4?md5hash=f27dc54454643cd26855c5767e9f7b1c&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/gaoxuefei.jpg" alt="高雪飞">
+      </div>
+      <div class="person-name">高雪飞</div>
+      <span class="dept-tag tag-bj">制造质量_北京基地</span>
+      <p class="person-motto">以创新破局 用协同筑梦——记钢铝混合SPR攻坚之路</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/35h5367L7JsCudGygGWstp-1774762042030-video-1080p.mp4?md5hash=99fffb948ea6513344418fd6a1482eff&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/tuchao.jpg" alt="屠超">
+      </div>
+      <div class="person-name">屠超</div>
+      <span class="dept-tag tag-cz">制造质量_常州基地</span>
+      <p class="person-motto">聚力攻坚破难题，质量提升践初心</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/56NNaeoSE0robWgw08cJj4-1775641416318-video-1080p.mp4?md5hash=c2efe823edf5b6ddeb86279936b98667&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/yangwenxi.jpg" alt="杨文喜">
+      </div>
+      <div class="person-name">杨文喜</div>
+      <span class="dept-tag tag-cz">制造质量_常州基地</span>
+      <p class="person-motto">攻坚W04防火墙漏水难题 践行超越用户需求</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/2TZ2CyIqZrpKsogHBOciYU-1775488344790-video-1080p.mp4?md5hash=27f1d6ad89005fd54b7a8833be7187a8&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+    <div class="person-card">
+      <div class="avatar-wrap">
+        <img src="stars_photos/zhaoyongbao.jpg" alt="赵永宝">
+      </div>
+      <div class="person-name">赵永宝</div>
+      <span class="dept-tag tag-cz">制造质量_常州基地</span>
+      <p class="person-motto">严把淋雨检验关，守护用户雨天出行</p>
+      <a class="btn-video" href="https://fed-values-web.chehejia.com/target/2nhM5IxDwjrPCyUNl5Yll2-1775547747548-video-1080p.mp4?md5hash=ab1c2500aa6aa99f2fde897f607417af&timestamp=1777889513" target="_blank">
+        <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+      </a>
+    </div>
+
+  </div>
+</div>
+
+<!-- ══ DIVIDER BAND ══ -->
+<div class="divider-band">
+  <p><strong>团队的力量</strong> &nbsp;·&nbsp; 每一个班组，都是品质的守护者</p>
+</div>
+
+<!-- ══ TEAM SECTION ══ -->
+<div class="section">
+  <div class="section-hd">
+    <div class="icon">🏆</div>
+    <div class="title-block">
+      <h2>团队价值观之星</h2>
+      <p>Team Star · 质量安全部</p>
+    </div>
+    <span class="count-badge">共 6 个</span>
+  </div>
+
+  <div class="team-grid">
+
+    <div class="team-card">
+      <img class="team-photo" src="stars_photos/team_audit3.jpg" alt="Audit三区">
+      <div class="team-body">
+        <div class="team-dept">质量体系</div>
+        <div class="team-name">Audit 三区</div>
+        <div class="team-bar"></div>
+        <p class="team-motto">严守质量零溢出，质量攻坚夺标兵</p>
+        <div class="team-btn-row">
+          <a class="btn-video" href="https://fed-values-web.chehejia.com/target/5pDtHcySmJqBIu36BBPNDi-1774680036932-video-1080p.mp4?md5hash=ae08a21bb3bd354f4470e2896083147b&timestamp=1777889513" target="_blank">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img class="team-photo" src="stars_photos/team_shenjian_beiq.jpg" alt="深度检验北区">
+      <div class="team-body">
+        <div class="team-dept">制造质量_常州基地 · 过程质量</div>
+        <div class="team-name">深度检验北区</div>
+        <div class="team-bar"></div>
+        <p class="team-motto">初心如磐守品质，匠心笃行保质量</p>
+        <div class="team-btn-row">
+          <a class="btn-video" href="https://fed-values-web.chehejia.com/target/i2kqk2y31q63Qfflk7Vop-1775517801918-video-1080p.mp4?md5hash=03fd17dc85225713a37a2afe256d2513&timestamp=1777889513" target="_blank">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img class="team-photo" src="stars_photos/team_zuzhong_line.jpg" alt="最终线检验">
+      <div class="team-body">
+        <div class="team-dept">制造质量_常州基地 · 整车检验南区 · 二车间A班</div>
+        <div class="team-name">最终线检验班组</div>
+        <div class="team-bar"></div>
+        <p class="team-motto">从零起步到五星标杆：南区最终线质量班组的破局之路</p>
+        <div class="team-btn-row">
+          <a class="btn-video" href="https://fed-values-web.chehejia.com/target/5U8Z89hPLpH9DcUSjaYkXH-1775146317282-video-1080p.mp4?md5hash=aec17ca18cbe469b9d267b372dfee3ff&timestamp=1777889513" target="_blank">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img class="team-photo" src="stars_photos/team_lushi.jpg" alt="路试班组">
+      <div class="team-body">
+        <div class="team-dept">制造质量_北京基地 · 质量检验</div>
+        <div class="team-name">路试班组</div>
+        <div class="team-bar"></div>
+        <p class="team-motto">匠心路试 寒暑无惧 闻声辨微 笃行守质</p>
+        <div class="team-btn-row">
+          <a class="btn-video" href="https://fed-values-web.chehejia.com/target/3v2lWSGxSiIpbgKC588D5J-1775204095478-video-1080p.mp4?md5hash=f666a691fdca7ab38ef559ab4d2495b4&timestamp=1777889513" target="_blank">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img class="team-photo" src="stars_photos/team_core_line.jpg" alt="Care线检验">
+      <div class="team-body">
+        <div class="team-dept">制造质量_常州基地 · 整车检验北区 · 检验A班</div>
+        <div class="team-name">Care 线检验班组</div>
+        <div class="team-bar"></div>
+        <p class="team-motto">挤时间破困局守零差错，海外铭牌攻坚彰显团队凝聚力</p>
+        <div class="team-btn-row">
+          <a class="btn-video" href="https://fed-values-web.chehejia.com/target/1oN9P07ohEGJuWfKwoWgN5-1775469946163-video-1080p.mp4?md5hash=5e1005b4c8b388e38559a47a7671c9f2&timestamp=1777889513" target="_blank">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="team-card">
+      <img class="team-photo" src="stars_photos/team_adas.jpg" alt="智能测试团队">
+      <div class="team-body">
+        <div class="team-dept">PQE</div>
+        <div class="team-name">智能测试团队</div>
+        <div class="team-bar"></div>
+        <p class="team-motto">AD4.0万里极限试验，智能测试筑牢用户安全防线！</p>
+        <div class="team-btn-row">
+          <a class="btn-video" href="https://fed-values-web.chehejia.com/target/5F62kBNVQwYhLrYJkim9T6-1775525244110-video-1080p.mp4?md5hash=cfbd232692f7d8a9c96c9768b3ad3efd&timestamp=1777889513" target="_blank">
+            <svg width="11" height="11" viewBox="0 0 11 11" fill="none"><path d="M2.5 1.5l7 4-7 4V1.5z" fill="currentColor"/></svg>观看视频
+          </a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<footer>
+  <strong>质量安全部</strong> &nbsp;·&nbsp; 2025年度价值观之星评选
+</footer>
+
+</body>
+</html>
